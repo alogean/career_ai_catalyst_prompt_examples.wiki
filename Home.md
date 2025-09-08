@@ -18,21 +18,38 @@ konstruktives Feedback mit konkreten Handlungsempfehlungen.
 ### Persönlichkeitstest
 **Prompt:**
 
-```Entwickle einen berufsbezogenen Persönlichkeitstest mit 20 Situationsfragen, der meine Arbeitsweise, Führungsstil und Teamdynamik analysiert. Jede Frage soll drei Antwortoptionen haben. Nach der Auswertung erstelle ein detailliertes Profil mit: 1) Persönlichkeitstyp und Stärken, 2) Ideale Arbeitsumgebung und Unternehmenskultur, 3) Passende Branchen und Rollen, 4) Entwicklungspotenziale. Verwende die Big-Five-Persönlichkeitsdimensionen als wissenschaftliche Basis.```
+```
+Entwickle einen berufsbezogenen Persönlichkeitstest mit 20 Situationsfragen, der meine Arbeitsweise, Führungsstil und Teamdynamik analysiert. 
+Jede Frage soll drei Antwortoptionen haben. 
+Nach der Auswertung erstelle ein detailliertes Profil mit: 
+1) Persönlichkeitstyp und Stärken, 
+2) Ideale Arbeitsumgebung und Unternehmenskultur, 
+3) Passende Branchen und Rollen, 
+4) Entwicklungspotenziale. Verwende die Big-Five-Persönlichkeitsdimensionen als wissenschaftliche Basis.
+```
+
 **Kommentar:** Der Prompt kombiniert strukturierte Testmethodik mit berufspraktischer Anwendung. Die Big-Five-Referenz sorgt für wissenschaftliche Fundierung und Glaubwürdigkeit.
 
 ### Intelligente Stärken-Analyse
 **Prompt:**
 
-```Analysiere meine beruflichen Stärken mit der Mosaik-Methode. Ich beschreibe dir 5-7 berufliche Situationen, in denen ich erfolgreich war. Identifiziere die zugrundeliegenden Stärken und Talente, die in allen Situationen sichtbar werden. Erstelle dann ein 'Stärken-Mosaik': Zeige mir, wie diese Stärken in verschiedenen Kombinationen neue Karrierewege ermöglichen. Gib mir für jede Stärken-Kombination konkrete Jobtitel und Branchen-Empfehlungen.```
+```
+Analysiere meine beruflichen Stärken mit der Mosaik-Methode. 
+Ich beschreibe dir 5-7 berufliche Situationen, in denen ich erfolgreich war. 
+Identifiziere die zugrundeliegenden Stärken und Talente, die in allen Situationen sichtbar werden. 
+Erstelle dann ein 'Stärken-Mosaik': Zeige mir, wie diese Stärken in verschiedenen Kombinationen 
+neue Karrierewege ermöglichen. Gib mir für jede Stärken-Kombination konkrete Jobtitel und Branchen-Empfehlungen.
+```
 
 **Kommentar:** Die Mosaik-Metapher macht abstrakte Stärken greifbar. Der Fokus auf Stärken-Kombinationen eröffnet neue Perspektiven und zeigt unkonventionelle Karrierewege auf.
 
 ### Mindfulness-App Unterstützung
 **Prompt:**
+
 ```
 "Erstelle ein 14-tägiges Achtsamkeitsprogramm für Jobsuchende. Entwickle tägliche 10-minütige Übungen, die gezielt Bewerbungsstress reduzieren und Selbstvertrauen stärken. Jede Übung soll drei Elemente enthalten: 1) Atemtechnik, 2) Körperwahrnehmung, 3) Positive Affirmationen für die Jobsuche. Erkläre die wissenschaftlichen Vorteile jeder Technik und gib praktische Tipps für die Integration in den Bewerbungsalltag."
 ```
+
 **Kommentar:** Der 14-Tage-Rahmen schafft Verbindlichkeit. Die Dreiteilung jeder Übung sorgt für Struktur, während die wissenschaftliche Fundierung Glaubwürdigkeit schafft.
 
 ## 2. Standortbestimmung – Kompetenzen & Bewerbungsunterlagen
