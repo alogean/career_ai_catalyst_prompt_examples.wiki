@@ -59,7 +59,14 @@ Erstelle ein 14-tägiges Achtsamkeitsprogramm für Jobsuchende. Entwickle tägli
 **Prompt:**
 
 ```
-Analysiere meine beruflichen Tätigkeiten und übersetze sie in marktfähige Kompetenz-Statements. Für jede Tätigkeit erstelle: 1) Eine quantifizierte Leistungsbeschreibung mit Zahlen/Ergebnissen, 2) Den Mehrwert für Arbeitgeber, 3) Moderne Fachbegriffe und Keywords. Zusätzlich führe eine Saläranalyse für meine Zielposition durch: Vergleiche Gehälter in Deutschland, Österreich und der Schweiz, aufgeschlüsselt nach Erfahrungslevel und Unternehmensgröße. Gib mir Verhandlungsstrategien für verschiedene Szenarien.
+Analysiere meine beruflichen Tätigkeiten und übersetze sie in marktfähige Kompetenz-Statements. 
+Für jede Tätigkeit erstelle: 
+  1) Eine quantifizierte Leistungsbeschreibung mit Zahlen/Ergebnissen, 
+  2) Den Mehrwert für Arbeitgeber, 
+  3) Moderne Fachbegriffe und Keywords. 
+Zusätzlich führe eine Saläranalyse für meine Zielposition durch: Vergleiche Gehälter in Deutschland, 
+Österreich und der Schweiz, aufgeschlüsselt nach Erfahrungslevel und Unternehmensgröße. 
+Gib mir Verhandlungsstrategien für verschiedene Szenarien.
 ```
 
 **Kommentar:** Die Kombination aus Kompetenz-Übersetzung und Marktdaten macht den Prompt hochpraktisch. Die geografische Aufteilung berücksichtigt den DACH-Markt optimal.
@@ -69,7 +76,13 @@ Analysiere meine beruflichen Tätigkeiten und übersetze sie in marktfähige Kom
 **Prompt:**
 
 ```
-Optimiere meinen Lebenslauf für ATS-Systeme und Recruiter gleichzeitig. Analysiere jeden Abschnitt nach: 1) ATS-Kompatibilität (Keywords, Format), 2) Recruiter-Freundlichkeit (Struktur, Lesbarkeit), 3) Relevanz für meine Zielposition. Erstelle zwei Versionen: Eine ATS-optimierte Textversion und eine design-orientierte PDF-Version. Begründe jede Änderung mit Recruiting-Best-Practices und gib mir eine Checkliste für zukünftige Anpassungen.
+Optimiere meinen Lebenslauf für ATS-Systeme und Recruiter gleichzeitig. 
+Analysiere jeden Abschnitt nach: 
+  1) ATS-Kompatibilität (Keywords, Format), 
+  2) Recruiter-Freundlichkeit (Struktur, Lesbarkeit), 
+  3) Relevanz für meine Zielposition. 
+Erstelle zwei Versionen: Eine ATS-optimierte Textversion und eine design-orientierte PDF-Version. 
+Begründe jede Änderung mit Recruiting-Best-Practices und gib mir eine Checkliste für zukünftige Anpassungen.
 ```
 
 **Kommentar:** Der duale Ansatz (ATS + Human) löst das häufige Dilemma zwischen Technik und Ästhetik. Die Begründungen schaffen Verständnis für Recruiting-Prozesse.
@@ -86,7 +99,8 @@ Erstelle:
   2) Eine 'About'-Section nach der Problem-Lösung-Erfolg-Formel, 
   3) Optimierte Jobbeschreibungen mit Storytelling-Elementen, 
   4) Skills-Priorisierung basierend auf Zielposition. 
-Jeder Text soll authentisch, suchmaschinenoptimiert und branchenspezifisch sein. Gib mir zusätzlich 10 Content-Ideen für regelmäßige Posts.
+Jeder Text soll authentisch, suchmaschinenoptimiert und branchenspezifisch sein. 
+Gib mir zusätzlich 10 Content-Ideen für regelmäßige Posts.
 ```
 
 **Kommentar:** Die mehrstufige Struktur deckt das komplette LinkedIn-Profil ab. Die Problem-Lösung-Erfolg-Formel schafft narrative Spannung und Relevanz.
@@ -95,7 +109,14 @@ Jeder Text soll authentisch, suchmaschinenoptimiert und branchenspezifisch sein.
 
 **Prompt:**
 ```
-Entwirf ein visuelles Branding-Konzept für meine Bewerbungsunterlagen. Erstelle Designvorgaben für: 1) Farbpalette (3 Hauptfarben + Akzentfarbe), 2) Typografie-Hierarchie, 3) Logo/Personal Brand Symbol, 4) Layout-Templates für CV, Anschreiben und LinkedIn-Banner. Das Design soll meine Persönlichkeit und Zielbranche widerspiegeln. Gib mir Canva-spezifische Anweisungen mit Element-Namen und Designprinzipien für ein konsistentes Erscheinungsbild.
+Entwirf ein visuelles Branding-Konzept für meine Bewerbungsunterlagen. 
+Erstelle Designvorgaben für: 
+  1) Farbpalette (3 Hauptfarben + Akzentfarbe), 
+  2) Typografie-Hierarchie, 
+  3) Logo/Personal Brand Symbol, 
+  4) Layout-Templates für CV, Anschreiben und LinkedIn-Banner. 
+Das Design soll meine Persönlichkeit und Zielbranche widerspiegeln. 
+Gib mir Canva-spezifische Anweisungen mit Element-Namen und Designprinzipien für ein konsistentes Erscheinungsbild.
 ```
 
 **Kommentar:** Der ganzheitliche Branding-Ansatz schafft Wiedererkennungswert. Die Canva-spezifischen Anweisungen machen die Umsetzung praktikabel.
@@ -105,7 +126,15 @@ Entwirf ein visuelles Branding-Konzept für meine Bewerbungsunterlagen. Erstelle
 **Prompt:**
 
 ```
-Führe einen umfassenden ATS-Kompatibilitätstest meiner Bewerbungsunterlagen durch. Prüfe: 1) Dateiformat und -größe, 2) Schriftarten und Formatierung, 3) Keyword-Dichte und -Platzierung, 4) Abschnittsüberschriften und Struktur, 5) Tabellen/Grafiken-Problematik. Erstelle einen detaillierten Fehlerbericht mit Prioritätsstufen (kritisch/wichtig/optional) und gib mir eine Schritt-für-Schritt-Anleitung zur Optimierung. Simuliere, wie mein CV in verschiedenen ATS-Systemen gelesen wird.
+Führe einen umfassenden ATS-Kompatibilitätstest meiner Bewerbungsunterlagen durch. 
+Prüfe: 
+  1) Dateiformat und -größe, 
+  2) Schriftarten und Formatierung, 
+  3) Keyword-Dichte und -Platzierung, 
+  4) Abschnittsüberschriften und Struktur, 
+  5) Tabellen/Grafiken-Problematik. 
+Erstelle einen detaillierten Fehlerbericht mit Prioritätsstufen (kritisch/wichtig/optional) und gib mir eine Schritt-für-Schritt-Anleitung zur Optimierung. 
+Simuliere, wie mein CV in verschiedenen ATS-Systemen gelesen wird.
 ```
 
 **Kommentar:** Die systematische Prüfung nach definierten Kriterien macht den Check nachvollziehbar. Die Prioritätsstufen helfen bei der effizienten Optimierung.
@@ -116,7 +145,14 @@ Führe einen umfassenden ATS-Kompatibilitätstest meiner Bewerbungsunterlagen du
 
 **Prompt:**
 ```
-Entwickle eine strategische LinkedIn-Akquise-Methodik für meine Jobsuche. Erstelle: 1) Suchfilter-Kombinationen für Entscheidungsträger in meiner Zielbranche, 2) Personalisierte Kontaktanfrage-Templates (5 verschiedene Varianten), 3) Follow-up-Sequenz über 4 Wochen, 4) Gesprächsleitfaden für Networking-Calls. Integriere Social Selling Prinzipien und gib mir KPIs für erfolgreiches Networking. Erkläre, wie ich echte Beziehungen aufbaue, nicht nur 'verkaufe'.
+Entwickle eine strategische LinkedIn-Akquise-Methodik für meine Jobsuche. 
+Erstelle: 
+  1) Suchfilter-Kombinationen für Entscheidungsträger in meiner Zielbranche, 
+  2) Personalisierte Kontaktanfrage-Templates (5 verschiedene Varianten), 
+  3) Follow-up-Sequenz über 4 Wochen, 
+  4) Gesprächsleitfaden für Networking-Calls. 
+Integriere Social Selling Prinzipien und gib mir KPIs für erfolgreiches Networking. 
+Erkläre, wie ich echte Beziehungen aufbaue, nicht nur 'verkaufe'.
 ```
 
 **Kommentar:** Der strategische Ansatz verhindert Spam-Verhalten. Die 4-Wochen-Sequenz schafft nachhaltigen Beziehungsaufbau statt schneller "Abschüsse".
@@ -125,7 +161,14 @@ Entwickle eine strategische LinkedIn-Akquise-Methodik für meine Jobsuche. Erste
 
 **Prompt:**
 ```
-Führe eine 360°-Analyse meiner Zielbranchen und -unternehmen durch. Für jede Branche analysiere: 1) Markttrends und Zukunftsaussichten, 2) Typical Career Paths und Aufstiegsmöglichkeiten, 3) Gehaltsstrukturen und Benefits, 4) Unternehmenskultur-Charakteristika. Für spezifische Unternehmen erstelle Firmenprofile mit: Geschäftsstrategie, aktuelle Herausforderungen, Hiring-Patterns und Schlüsselpersonen. Gib mir Networking-Einstiegspunkte und Interview-relevante Insights.
+Führe eine 360°-Analyse meiner Zielbranchen und -unternehmen durch. 
+Für jede Branche analysiere: 
+  1) Markttrends und Zukunftsaussichten, 
+  2) Typical Career Paths und Aufstiegsmöglichkeiten, 
+  3) Gehaltsstrukturen und Benefits, 
+  4) Unternehmenskultur-Charakteristika. 
+Für spezifische Unternehmen erstelle Firmenprofile mit: Geschäftsstrategie, aktuelle Herausforderungen, Hiring-Patterns und Schlüsselpersonen. 
+Gib mir Networking-Einstiegspunkte und Interview-relevante Insights.
 ```
 
 **Kommentar:** Die 360°-Metapher verdeutlicht die Vollständigkeit. Die Verbindung von Branche und spezifischen Unternehmen schafft Tiefe und Anwendbarkeit.
