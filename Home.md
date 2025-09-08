@@ -2,21 +2,21 @@
 
 ### Reflexionsfragen und Strukturhilfe
 **Prompt:**
+
 ```Führe mich durch eine strukturierte Selbstreflexion nach meiner Kündigung. Erstelle einen systematischen Fragenkatalog in drei Phasen: 1) Emotionale Verarbeitung (Was fühle ich? Welche Ängste habe ich?), 2) Erkenntnisgewinn (Was habe ich gelernt? Welche Muster erkenne ich?), 3) Zukunftsorientierung (Was möchte ich anders machen? Welche Chancen sehe ich?). Strukturiere jede Phase mit 5-7 tiefgreifenden Fragen und gib mir nach jeder Antwort konstruktives Feedback mit konkreten Handlungsempfehlungen.```
 **Kommentar:** Dieser Prompt nutzt eine dreistufige Struktur (Vergangenheit-Gegenwart-Zukunft) und fordert interaktives Feedback. Die Phaseneinteilung hilft bei der emotionalen Verarbeitung und verhindert Überforderung.
 
 ### Persönlichkeitstest
 **Prompt:**
-```
-"Entwickle einen berufsbezogenen Persönlichkeitstest mit 20 Situationsfragen, der meine Arbeitsweise, Führungsstil und Teamdynamik analysiert. Jede Frage soll drei Antwortoptionen haben. Nach der Auswertung erstelle ein detailliertes Profil mit: 1) Persönlichkeitstyp und Stärken, 2) Ideale Arbeitsumgebung und Unternehmenskultur, 3) Passende Branchen und Rollen, 4) Entwicklungspotenziale. Verwende die Big-Five-Persönlichkeitsdimensionen als wissenschaftliche Basis."
-```
+
+```Entwickle einen berufsbezogenen Persönlichkeitstest mit 20 Situationsfragen, der meine Arbeitsweise, Führungsstil und Teamdynamik analysiert. Jede Frage soll drei Antwortoptionen haben. Nach der Auswertung erstelle ein detailliertes Profil mit: 1) Persönlichkeitstyp und Stärken, 2) Ideale Arbeitsumgebung und Unternehmenskultur, 3) Passende Branchen und Rollen, 4) Entwicklungspotenziale. Verwende die Big-Five-Persönlichkeitsdimensionen als wissenschaftliche Basis.```
 **Kommentar:** Der Prompt kombiniert strukturierte Testmethodik mit berufspraktischer Anwendung. Die Big-Five-Referenz sorgt für wissenschaftliche Fundierung und Glaubwürdigkeit.
 
 ### Intelligente Stärken-Analyse
 **Prompt:**
-```
-"Analysiere meine beruflichen Stärken mit der Mosaik-Methode. Ich beschreibe dir 5-7 berufliche Situationen, in denen ich erfolgreich war. Identifiziere die zugrundeliegenden Stärken und Talente, die in allen Situationen sichtbar werden. Erstelle dann ein 'Stärken-Mosaik': Zeige mir, wie diese Stärken in verschiedenen Kombinationen neue Karrierewege ermöglichen. Gib mir für jede Stärken-Kombination konkrete Jobtitel und Branchen-Empfehlungen."
-```
+
+```Analysiere meine beruflichen Stärken mit der Mosaik-Methode. Ich beschreibe dir 5-7 berufliche Situationen, in denen ich erfolgreich war. Identifiziere die zugrundeliegenden Stärken und Talente, die in allen Situationen sichtbar werden. Erstelle dann ein 'Stärken-Mosaik': Zeige mir, wie diese Stärken in verschiedenen Kombinationen neue Karrierewege ermöglichen. Gib mir für jede Stärken-Kombination konkrete Jobtitel und Branchen-Empfehlungen.```
+
 **Kommentar:** Die Mosaik-Metapher macht abstrakte Stärken greifbar. Der Fokus auf Stärken-Kombinationen eröffnet neue Perspektiven und zeigt unkonventionelle Karrierewege auf.
 
 ### Mindfulness-App Unterstützung
