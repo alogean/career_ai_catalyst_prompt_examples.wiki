@@ -2,9 +2,7 @@
 
 ### Reflexionsfragen und Strukturhilfe
 **Prompt:**
-```
-"Führe mich durch eine strukturierte Selbstreflexion nach meiner Kündigung. Erstelle einen systematischen Fragenkatalog in drei Phasen: 1) Emotionale Verarbeitung (Was fühle ich? Welche Ängste habe ich?), 2) Erkenntnisgewinn (Was habe ich gelernt? Welche Muster erkenne ich?), 3) Zukunftsorientierung (Was möchte ich anders machen? Welche Chancen sehe ich?). Strukturiere jede Phase mit 5-7 tiefgreifenden Fragen und gib mir nach jeder Antwort konstruktives Feedback mit konkreten Handlungsempfehlungen."
-```
+```Führe mich durch eine strukturierte Selbstreflexion nach meiner Kündigung. Erstelle einen systematischen Fragenkatalog in drei Phasen: 1) Emotionale Verarbeitung (Was fühle ich? Welche Ängste habe ich?), 2) Erkenntnisgewinn (Was habe ich gelernt? Welche Muster erkenne ich?), 3) Zukunftsorientierung (Was möchte ich anders machen? Welche Chancen sehe ich?). Strukturiere jede Phase mit 5-7 tiefgreifenden Fragen und gib mir nach jeder Antwort konstruktives Feedback mit konkreten Handlungsempfehlungen.```
 **Kommentar:** Dieser Prompt nutzt eine dreistufige Struktur (Vergangenheit-Gegenwart-Zukunft) und fordert interaktives Feedback. Die Phaseneinteilung hilft bei der emotionalen Verarbeitung und verhindert Überforderung.
 
 ### Persönlichkeitstest
