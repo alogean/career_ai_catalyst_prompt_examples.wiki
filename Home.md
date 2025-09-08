@@ -1,6 +1,7 @@
-## 1. Umgang mit Kündigung / emotionale Erarbeitung; Standortbestimmung
+# 1. Umgang mit Kündigung / emotionale Erarbeitung; Standortbestimmung
 
-### Reflexionsfragen und Strukturhilfe
+## Reflexionsfragen und Strukturhilfe
+
 **Prompt:**
 
 ```
@@ -47,14 +48,14 @@ neue Karrierewege ermöglichen. Gib mir für jede Stärken-Kombination konkrete 
 **Prompt:**
 
 ```
-"Erstelle ein 14-tägiges Achtsamkeitsprogramm für Jobsuchende. Entwickle tägliche 10-minütige Übungen, die gezielt Bewerbungsstress reduzieren und Selbstvertrauen stärken. Jede Übung soll drei Elemente enthalten: 1) Atemtechnik, 2) Körperwahrnehmung, 3) Positive Affirmationen für die Jobsuche. Erkläre die wissenschaftlichen Vorteile jeder Technik und gib praktische Tipps für die Integration in den Bewerbungsalltag."
+Erstelle ein 14-tägiges Achtsamkeitsprogramm für Jobsuchende. Entwickle tägliche 10-minütige Übungen, die gezielt Bewerbungsstress reduzieren und Selbstvertrauen stärken. Jede Übung soll drei Elemente enthalten: 1) Atemtechnik, 2) Körperwahrnehmung, 3) Positive Affirmationen für die Jobsuche. Erkläre die wissenschaftlichen Vorteile jeder Technik und gib praktische Tipps für die Integration in den Bewerbungsalltag.
 ```
 
 **Kommentar:** Der 14-Tage-Rahmen schafft Verbindlichkeit. Die Dreiteilung jeder Übung sorgt für Struktur, während die wissenschaftliche Fundierung Glaubwürdigkeit schafft.
 
-## 2. Standortbestimmung – Kompetenzen & Bewerbungsunterlagen
+# 2. Standortbestimmung – Kompetenzen & Bewerbungsunterlagen
 
-### Formulierungen & Salärvergleiche
+## Formulierungen & Salärvergleiche
 **Prompt:**
 ```
 "Analysiere meine beruflichen Tätigkeiten und übersetze sie in marktfähige Kompetenz-Statements. Für jede Tätigkeit erstelle: 1) Eine quantifizierte Leistungsbeschreibung mit Zahlen/Ergebnissen, 2) Den Mehrwert für Arbeitgeber, 3) Moderne Fachbegriffe und Keywords. Zusätzlich führe eine Saläranalyse für meine Zielposition durch: Vergleiche Gehälter in Deutschland, Österreich und der Schweiz, aufgeschlüsselt nach Erfahrungslevel und Unternehmensgröße. Gib mir Verhandlungsstrategien für verschiedene Szenarien."
